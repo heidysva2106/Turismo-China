@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="es">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo en China</title>
+    <link rel="stylesheet" href="css/Style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="images/logo_china.png" alt="logo_china">
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="menu-principal">
+            ☰
+        </button>
+
+
+        <nav id="menu-principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+
+                <li class="menu-item">
+                    <a href="donde_ir.html">Dónde ir</a>
+                    <ul class="submenu">
+                        <li><a href="donde_ir.html#ciudades">Ciudades</a></li>
+                        <li><a href="donde_ir.html#sitios-historicos">Sitios históricos</a></li>
+                        <li><a href="donde_ir.html#templos">Templos</a></li>
+                        <li><a href="donde_ir.html#paisajes-naturales">Paisajes naturales</a></li>
+                        <li><a href="donde_ir.html#pueblos-tradicionales">Pueblos tradicionales</a></li>
+                        <li><a href="donde_ir.html#mercados-nocturnos">Mercados nocturnos</a></li>
+                        <li><a href="donde_ir.html#festivales">Festivales</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="que_hacer.html">Qué hacer</a>
+                    <ul class="submenu">
+                        <li><a href="que_hacer.html#cultura-tradiciones">Cultura y tradiciones</a></li>
+                        <li><a href="que_hacer.html#gastronomia">Gastronomía</a></li>
+                        <li><a href="que_hacer.html#ciudades-modernas">Ciudades modernas</a></li>
+                        <li><a href="que_hacer.html#naturaleza-aventura">Naturaleza y aventura</a></li>
+                        <li><a href="que_hacer.html#entretenimiento">Entretenimiento</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="#">Planificar</a>
+                    <ul class="submenu">
+                        <li><a href="#">Itinerarios</a></li>
+                        <li><a href="#">Transporte</a></li>
+                        <li><a href="#">Mapa interactivo</a></li>
+                        <li><a href="#">Clima</a></li>
+                        <li><a href="#">Consejos de viaje</a></li>
+                        <li><a href="#">Preguntas frecuentes</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="#">Blog</a>
+                    <ul class="submenu">
+                        <li><a href="#">Artículos</a></li>
+                        <li><a href="#">Consejos de viaje</a></li>
+                        <li><a href="#">Noticias</a></li>
+                        <li><a href="#">Experiencias</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+
+        <div class="idioma">
+            <select id="idioma" name="idioma" aria-label="Seleccionar idioma">
+                <option value="es">Español</option>
+                <option value="en">Inglés</option>
+            </select>
+        </div>
+    </header>
+
+
+    <main>
+        <!-- Banner Principal -->
+        <section class="banner">
+            <div class="overlay">
+
+
+                <div id="saludo-hora" class="saludo-hora" aria-live="polite">
+                    <span class="etiqueta-saludo">UN SALUDO PARA TI</span>
+                    <strong class="titulo-saludo"></strong>
+                    <span class="frase-saludo"></span>
+                </div>
+
+
+                <div class="banner-content">
+
+                    <h1>CHINA</h1>
+                    <p id="mensaje-bienvenida" aria-live="polite">
+                        Bienvenido a China, donde cada destino guarda una historia
+                        y cada experiencia se convierte en un recuerdo inolvidable.
+                    </p>
+
+                    <a href="#destinos" class="btn">Explorar</a>
+
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Sección de Destinos -->
+
+        <div class="header-destinos">
+            <h3>Destinos en china</h3>
+        </div>
+
+
+        <section id="destinos" class="Destinos">
+
+            <article>
+                <a href="#" class="card">
+                    <img src="images/Ciudad_prohibida.jpeg" alt="Vista de la Ciudad Prohibida en China">
+                    <div class="titulo">La Ciudad Prohibida</div>
+                </a>
+            </article>
+
+            <article>
+                <a href="#" class="card grande">
+                    <img src="images/Templo_del_cielo.jpg" alt="Vista del Templo del Cielo en China">
+                    <div class="titulo">El Templo del Cielo</div>
+                </a>
+            </article>
+
+            <article>
+                <a href="#" class="card">
+                    <img src="images/Fenghuang.jpg" alt="Vista del pueblo tradicional de Fenghuang">
+                    <div class="titulo">Fenghuang</div>
+                </a>
+            </article>
+
+            <article>
+                <a href="#" class="card">
+                    <img src="images/muralla_china.jpg" alt="Vista de la Gran Muralla China entre montañas">
+                    <div class="titulo">La Gran Muralla China</div>
+                </a>
+            </article>
+
+            <article>
+                <a href="#" class="card">
+                    <img src="images/Ciudad_antigua_pingyao.jpg"
+                        alt="Calles y arquitectura tradicional de la ciudad antigua de Pingyao">
+                    <div class="titulo">La Ciudad Antigua Pingyao</div>
+                </a>
+            </article>
+
+            <article>
+                <a href="#" class="card">
+                    <img src="images/Pekín.jpg" alt="Vista de la ciudad de Pekín, también conocida como Beijing">
+                    <div class="titulo">Pekín (Beijing)</div>
+                </a>
+            </article>
+
+            <article>
+                <a href="#" class="card">
+                    <img src="images/Xi'an.png" alt="Vista de la ciudad histórica de Xi'an">
+                    <div class="titulo">Xi'an (Chang'an)</div>
+                </a>
+            </article>
+
+        </section>
+
+
+
+        <!-- Sección que hacer en chiina?? -->
+
+        <div class="que_hacer_china">
+            <h3>¿Qué hacer en China?</h3>
+
+            <p>Descubre la riqueza cultural, histórica y natural de China, un país lleno de contrastes donde la
+                tradición y
+                la modernidad conviven. Desde majestuosas murallas y templos milenarios hasta ciudades futuristas y
+                paisajes
+                naturales impresionantes, China ofrece experiencias únicas para todo tipo de viajeros: aventura,
+                cultura,
+                gastronomía y mucho más.</p>
+
+        </div>
+
+
+        <section class="carrusel-container">
+
+
+            <button class="flecha izquierda">&#10094;</button>
+
+
+            <div class="carrusel">
+
+
+                <div class="carrusel-track">
+
+                    <!-- CARD 1 -->
+                    <article class="card-carrusel">
+                        <img src="images/montañas_flotantes_Zhangjiajie.jpg"
+                            alt="Montañas de Zhangjiajie con formaciones rocosas elevadas">
+                        <p>Aventúrate en las montañas flotantes de Zhangjiajie</p>
+                    </article>
+
+                    <!-- CARD 2 -->
+                    <article class="card-carrusel">
+                        <img src="images/osos_panda.jpg" alt="Osos panda gigantes en su hábitat">
+                        <p>Conoce los osos panda gigantes en Chengdu</p>
+                    </article>
+
+                    <!-- CARD 3 -->
+                    <article class="card-carrusel">
+                        <img src="images/río_Li.jpg" alt="Paisaje natural del río Li rodeado de montañas">
+                        <p>Navega entre paisajes de ensueño en el río Li</p>
+                    </article>
+
+                    <!-- CARD 4 -->
+                    <article class="card-carrusel">
+                        <img src="images/vida_nocturna_Shanghái.jpg"
+                            alt="Edificios iluminados durante la noche en Shanghái">
+                        <p>Explora la vibrante vida nocturna de Shanghái</p>
+                    </article>
+
+                    <!-- CARD 5 -->
+                    <article class="card-carrusel">
+                        <img src="images/antigua _ciudad_Pingyao.jpeg"
+                            alt="Arquitectura y calles tradicionales de la ciudad antigua de Pingyao">
+                        <p>Descubre la antigua ciudad de Pingyao</p>
+                    </article>
+
+                    <!-- CARD 6 -->
+                    <article class="card-carrusel">
+                        <img src="images/Ruta_de_la_Seda_Dunhuang.jpg"
+                            alt="Paisaje relacionado con la Ruta de la Seda en Dunhuang">
+                        <p>Viaja por la Ruta de la Seda en Dunhuang</p>
+                    </article>
+
+                    <!-- CARD 7 -->
+                    <article class="card-carrusel">
+                        <img src="images/tradiciones_milenarias_chinas.jpg" alt="Tradiciones culturales de China">
+                        <p>Sumérgete en tradiciones milenarias chinas</p>
+                    </article>
+
+                    <!-- CARD 8 -->
+                    <article class="card-carrusel">
+                        <img src="images/jardines_clásicos_Suzhou.jpg" alt="Jardín clásico chino en Suzhou">
+                        <p>Admira los jardines clásicos de Suzhou</p>
+                    </article>
+
+                </div>
+            </div>
+
+
+            <button class="flecha derecha">&#10095;</button>
+
+        </section>
+
+
+        <!-- SECCIÓN Planifica tu viaje a China------------------------------------------------------------------->
+
+        <section class="viaje">
+
+            <!-- TEXTO IZQUIERDA -->
+            <div class="viaje-left">
+                <h3>Planifica tu viaje a china</h3>
+                <p>Todo lo que necesitas saber antes de viajar: cultura, destinos y transporte.</p>
+
+                <div class="iconos">
+                    <div class="item">
+                        <div class="circulo">
+                            <img src="images/ciudad.png" alt="Ilustración de una ciudad">
+                        </div>
+                        <h4>Ciudades Icónicas</h4>
+                        <p>Descubre lugares como Pekín, Shanghái y Xi’an.</p>
+                    </div>
+
+                    <div class="item">
+                        <div class="circulo">
+                            <img src="images/cultura.png" alt="Ilustración de la cultura y las tradiciones">
+                        </div>
+                        <h4>Cultura y tradiciones</h4>
+                        <p>Explora templos, murallas y costumbres únicas.</p>
+                    </div>
+
+                    <div class="item">
+                        <div class="circulo">
+                            <img src="images/transporte.png" alt="Ilustración del transporte">
+                        </div>
+                        <h4>Transporte eficiente</h4>
+                        <p>Viaja con trenes rápidos y transporte moderno.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CARDS DERECHA -->
+            <div class="viaje-right">
+
+                <div class="card-viaje">
+                    <img src="images/historia.png" alt="Ilustración de la historia de China">
+                    <div>
+                        <h2>Historia Milenaria</h2>
+                        <p>Explora templos, palacios imperiales y la Gran Muralla de China.</p>
+                    </div>
+                </div>
+
+                <div class="card-viaje">
+                    <img src="images/comida.png" alt="Ilustración de la gastronomía china">
+                    <div>
+                        <h2>Gastronomía única</h2>
+                        <p>Disfruta platos tradicionales como dim sum y pato pekinés.</p>
+                    </div>
+                </div>
+
+                <div class="card-viaje">
+                    <img src="images/transporte2.png" alt="Ilustración del transporte moderno">
+                    <div>
+                        <h2>Movilidad moderna</h2>
+                        <p>Viaja rápido con trenes de alta velocidad y transporte eficiente.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+        <!-- SECCIÓN ¿SABÍAS QUE?------------------------------------------------------------------->
+        <section class="seccion-imagen">
+
+            <div class="contenedor-imagenes">
+
+                <img src="images/imagen_grande.png" alt="Imagen destacada sobre la cultura y el turismo en China"
+                    class="imagen-grande">
+
+
+            </div>
+
+
+        </section>
+
+        <section class="seccion-texto">
+
+            <div class="contenedor-texto">
+
+                <div class="info-contenido">
+                    <img src="images/imagen_pequeña.png" alt="Imagen complementaria sobre el turismo en China"
+                        class="imagen-pequeña">
+                </div>
+
+                <div class="texto">
+                    <h3>¿Sabías que?</h3>
+
+                    <p>
+                        China es uno de los países más antiguos del mundo, con más de 4,000 años de historia.
+                        Su cultura, arquitectura y tradiciones han influido profundamente en muchas partes del mundo.
+                    </p>
+
+                    <a href="#" class="btn">Ver más</a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <div class="footer-logo">
+                <img src="images/logo_china.png" alt="Logo del sitio web de turismo en China">
+                <p>© 2026 Proyecto académico - Turismo en China</p>
+            </div>
+
+
+            <div class="footer-col">
+                <h4>Explorar</h4>
+                <ul>
+                    <li><a href="#">Destinos en China</a></li>
+                    <li><a href="#">Qué hacer en China</a></li>
+                    <li><a href="#">Paisajes naturales</a></li>
+                    <li><a href="#">Ciudades turísticas</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-col">
+                <h4>Información</h4>
+                <ul>
+                    <li><a href="#">Sobre China</a></li>
+                    <li><a href="#">Cultura y tradiciones</a></li>
+                    <li><a href="#">Gastronomía</a></li>
+                    <li><a href="#">Festivales</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer-col">
+                <h4>Planifica tu viaje</h4>
+                <ul>
+                    <li><a href="#">Consejos de viaje</a></li>
+                    <li><a href="#">Transporte</a></li>
+                    <li><a href="#">Mejor época para viajar</a></li>
+                    <li><a href="#">Información para turistas</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+
+
+
+</body>
+
+</html>

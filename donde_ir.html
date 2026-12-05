@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dónde ir</title>
+
+    <link rel="stylesheet" href="css/Style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <div class="logo">
+            <img src="images/logo_china.png" alt="Logo del sitio web de turismo en China">
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="menu-principal">
+            ☰
+        </button>
+
+
+        <nav id="menu-principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+
+                <li class="menu-item">
+                    <a href="donde_ir.html">Dónde ir</a>
+                    <ul class="submenu">
+                        <li><a href="donde_ir.html#ciudades">Ciudades</a></li>
+                        <li><a href="donde_ir.html#sitios-historicos">Sitios históricos</a></li>
+                        <li><a href="donde_ir.html#templos">Templos</a></li>
+                        <li><a href="donde_ir.html#paisajes-naturales">Paisajes naturales</a></li>
+                        <li><a href="donde_ir.html#pueblos-tradicionales">Pueblos tradicionales</a></li>
+                        <li><a href="donde_ir.html#mercados-nocturnos">Mercados nocturnos</a></li>
+                        <li><a href="donde_ir.html#festivales">Festivales</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="que_hacer.html">Qué hacer</a>
+                    <ul class="submenu">
+                        <li><a href="que_hacer.html#cultura-tradiciones">Cultura y tradiciones</a></li>
+                        <li><a href="que_hacer.html#gastronomia">Gastronomía</a></li>
+                        <li><a href="que_hacer.html#ciudades-modernas">Ciudades modernas</a></li>
+                        <li><a href="que_hacer.html#naturaleza-aventura">Naturaleza y aventura</a></li>
+                        <li><a href="que_hacer.html#entretenimiento">Entretenimiento</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="#">Planificar</a>
+                    <ul class="submenu">
+                        <li><a href="#">Itinerarios</a></li>
+                        <li><a href="#">Transporte</a></li>
+                        <li><a href="#">Mapa interactivo</a></li>
+                        <li><a href="#">Clima</a></li>
+                        <li><a href="#">Consejos de viaje</a></li>
+                        <li><a href="#">Preguntas frecuentes</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="#">Blog</a>
+                    <ul class="submenu">
+                        <li><a href="#">Artículos</a></li>
+                        <li><a href="#">Consejos de viaje</a></li>
+                        <li><a href="#">Noticias</a></li>
+                        <li><a href="#">Experiencias</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+
+        <div class="idioma">
+            <select id="idioma" name="idioma" aria-label="Seleccionar idioma">
+                <option value="es">Español</option>
+                <option value="en">Inglés</option>
+            </select>
+        </div>
+
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main>
+
+        <section class="donde_ir">
+
+            <h1 class="titulo-pagina">Dónde ir</h1>
+
+            <p>
+                Descubre algunos de los lugares más impresionantes de China, desde ciudades modernas
+                hasta templos antiguos y paisajes naturales únicos.
+            </p>
+
+            <!-- CATEGORÍA 1 -->
+
+            <section class="categoria_destino" id="ciudades">
+
+                <div class="imagen_grande_destino">
+
+                    <img src="images/Shanghai_grande.jpg"
+                        alt="Vista panorámica de la ciudad moderna de Shanghái iluminada durante la noche"
+                        class="imagen_principal">
+
+                    <div class="overlay_grande">
+                        <h3>Shanghái</h3>
+                    </div>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div class="info_categoria">
+
+                    <h4>Ciudades</h4>
+
+                    <div class="carrusel_destinos">
+
+                        <button type="button" class="flecha_donde_ir izquierda"
+                            aria-label="Mostrar destinos anteriores">
+                            &#10094;
+                        </button>
+
+                        <div class="slider_container">
+
+                            <div class="slider_track">
+
+                                <!-- CARD 1 -->
+                                <article class="card_pequena">
+                                    <img src="images/beijing.jpg"
+                                        alt="Vista urbana de Beijing con edificios modernos y arquitectura tradicional">
+                                    <div class="overlay_card_destino">
+                                        <p>Beijing</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 2 -->
+                                <article class="card_pequena">
+                                    <img src="images/shenzhen.jpg"
+                                        alt="Rascacielos modernos de Shenzhen durante la noche">
+                                    <div class="overlay_card_destino">
+                                        <p>Shenzhen</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 3 -->
+                                <article class="card_pequena">
+                                    <img src="images/chengdu.jpg"
+                                        alt="Paisaje urbano de Chengdu con luces y edificios modernos">
+                                    <div class="overlay_card_destino">
+                                        <p>Chengdu</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 4 -->
+                                <article class="card_pequena">
+                                    <img src="images/guangzhou.jpg"
+                                        alt="Vista moderna de Guangzhou con edificios y arboles">
+                                    <div class="overlay_card_destino">
+                                        <p>Guangzhou</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 5 -->
+                                <article class="card_pequena">
+                                    <img src="images/hongkong.jpg"
+                                        alt="Vista nocturna de Hong Kong con rascacielos iluminados">
+                                    <div class="overlay_card_destino">
+                                        <p>Hong Kong</p>
+                                    </div>
+                                </article>
+
+                            </div>
+
+                        </div>
+
+
+
+                        <button type="button" class="flecha_donde_ir derecha" aria-label="Mostrar destinos siguientes">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- CATEGORÍA 2 -->
+
+            <section class="categoria_destino reverse" id="sitios-historicos">
+
+                <!-- IMAGEN GRANDE -->
+                <div class="imagen_grande_destino">
+
+                    <img src="images/Muralla_China.jpg" alt="Vista de la Gran Muralla China entre montañas"
+                        class="imagen_principal">
+
+                    <div class="overlay_grande">
+                        <h3>Gran Muralla China</h3>
+                    </div>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div class="info_categoria">
+
+                    <h4>Sitios históricos y patrimonio antiguo</h4>
+
+                    <div class="carrusel_destinos">
+
+                        <button type="button" class="flecha_donde_ir izquierda"
+                            aria-label="Mostrar destinos anteriores">
+                            &#10094;
+                        </button>
+
+                        <div class="slider_container">
+
+                            <div class="slider_track">
+
+                                <!-- CARD 1 -->
+                                <article class="card_pequena">
+                                    <img src="images/ciudad_prohibida.jpg"
+                                        alt="Vista de la Ciudad Prohibida en Beijing">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Ciudad Prohibida</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 2 -->
+                                <article class="card_pequena">
+                                    <img src="images/templo_cielo.jpg" alt="Templo del Cielo en China">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Templo del Cielo</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 3 -->
+                                <article class="card_pequena">
+                                    <img src="images/ejercito_terracota.jpg" alt="Ejército de Terracota en Xi'an">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Terracota</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 4 -->
+                                <article class="card_pequena">
+                                    <img src="images/palacio_verano.jpg" alt="Palacio de Verano en Beijing">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Palacio de Verano</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 5 -->
+                                <article class="card_pequena">
+                                    <img src="images/leshan.jpg" alt="Gran Buda de Leshan">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Buda de Leshan</p>
+                                    </div>
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button" class="flecha_donde_ir derecha" aria-label="Mostrar destinos siguientes">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+            <!-- CATEGORÍA 3 -->
+
+            <section class="categoria_destino" id="templos">
+
+                <!-- IMAGEN GRANDE -->
+                <div class="imagen_grande_destino">
+
+                    <img src="images/templo_budista.jpg" alt="Templo budista tradicional rodeado de naturaleza en China"
+                        class="imagen_principal">
+
+                    <div class="overlay_grande">
+                        <h3>Templos Budistas</h3>
+                    </div>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div class="info_categoria">
+
+                    <h4>Templos y espacios espirituales</h4>
+
+                    <div class="carrusel_destinos">
+
+                        <button type="button" class="flecha_donde_ir izquierda"
+                            aria-label="Mostrar destinos anteriores">
+                            &#10094;
+                        </button>
+
+                        <div class="slider_container">
+
+                            <div class="slider_track">
+
+                                <!-- CARD 1 -->
+                                <article class="card_pequena">
+                                    <img src="images/shaolin.jpg" alt="Templo Shaolin en China">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Shaolin</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 2 -->
+                                <article class="card_pequena">
+                                    <img src="images/lama.jpg" alt="Templo Lama en Beijing">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Templo Lama</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 3 -->
+                                <article class="card_pequena">
+                                    <img src="images/wenshu.jpg" alt="Monasterio Wenshu en Chengdu">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Monasterio Wenshu</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 4 -->
+                                <article class="card_pequena">
+                                    <img src="images/lingyin.jpg" alt="Templo Lingyin en Hangzhou">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Lingyin</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 5 -->
+                                <article class="card_pequena">
+                                    <img src="images/templo_colgante.jpg"
+                                        alt="Templo Colgante de Datong en Shanxi construido sobre un acantilado">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Templo Colgante</p>
+                                    </div>
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button" class="flecha_donde_ir derecha" aria-label="Mostrar destinos siguientes">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+            <!-- CATEGORÍA 4 -->
+
+            <section class="categoria_destino reverse" id="paisajes-naturales">
+
+                <!-- IMAGEN GRANDE -->
+                <div class="imagen_grande_destino">
+
+                    <img src="images/zhangjiajie.jpg" alt="Montañas escénicas de Zhangjiajie cubiertas de neblina"
+                        class="imagen_principal">
+
+                    <div class="overlay_grande">
+                        <h3>Zhangjiajie</h3>
+                    </div>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div class="info_categoria">
+
+                    <h4>Paisajes naturales y montañas escénicas</h4>
+
+                    <div class="carrusel_destinos">
+
+                        <button type="button" class="flecha_donde_ir izquierda"
+                            aria-label="Mostrar destinos anteriores">
+                            &#10094;
+                        </button>
+
+                        <div class="slider_container">
+
+                            <div class="slider_track">
+
+                                <!-- CARD 1 -->
+                                <article class="card_pequena">
+                                    <img src="images/guilin.jpg" alt="Paisajes naturales de Guilin con montañas y río">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Guilin</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 2 -->
+                                <article class="card_pequena">
+                                    <img src="images/montana_amarilla.jpg"
+                                        alt="Montañas Amarillas de China entre las nubes">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Montañas Amarillas</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 3 -->
+                                <article class="card_pequena">
+                                    <img src="images/jiuzhaigou.jpg" alt="Lagos y naturaleza en Jiuzhaigou">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Jiuzhaigou</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 4 -->
+                                <article class="card_pequena">
+                                    <img src="images/tiger_leaping.jpg"
+                                        alt="Paisaje natural del Salto del Tigre en China">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Tiger Leaping Gorge</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 5 -->
+                                <article class="card_pequena">
+                                    <img src="images/lago_oeste.jpg" alt="Paisaje natural del Lago Oeste en Hangzhou">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Lago Oeste</p>
+                                    </div>
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button" class="flecha_donde_ir derecha" aria-label="Mostrar destinos siguientes">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+            <!-- CATEGORÍA 5 -->
+
+            <section class="categoria_destino" id="pueblos-tradicionales">
+
+                <!-- IMAGEN GRANDE -->
+                <div class="imagen_grande_destino">
+
+                    <img src="images/fenghuang_noche.jpg"
+                        alt="Pueblo tradicional de Fenghuang iluminado durante la noche" class="imagen_principal">
+
+                    <div class="overlay_grande">
+                        <h3>Fenghuang</h3>
+                    </div>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div class="info_categoria">
+
+                    <h4>Pueblos tradicionales y cultura ancestral</h4>
+
+                    <div class="carrusel_destinos">
+
+                        <button type="button" class="flecha_donde_ir izquierda"
+                            aria-label="Mostrar destinos anteriores">
+                            &#10094;
+                        </button>
+
+                        <div class="slider_container">
+
+                            <div class="slider_track">
+
+                                <!-- CARD 1 -->
+                                <article class="card_pequena">
+                                    <img src="images/lijiang.jpg" alt="Calles tradicionales de Lijiang en China">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Lijiang</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 2 -->
+                                <article class="card_pequena">
+                                    <img src="images/wuzhen.jpeg" alt="Canales y arquitectura antigua de Wuzhen">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Wuzhen</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 3 -->
+                                <article class="card_pequena">
+                                    <img src="images/antigua _ciudad_Pingyao.jpeg"
+                                        alt="Ciudad antigua de Pingyao en China">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Pingyao</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 4 -->
+                                <article class="card_pequena">
+                                    <img src="images/xitang.jpg" alt="Pueblo tradicional de Xitang con faroles chinos">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Xitang</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 5 -->
+                                <article class="card_pequena">
+                                    <img src="images/hongcun.jpg"
+                                        alt="Pueblo ancestral de Hongcun rodeado de naturaleza">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Hongcun</p>
+                                    </div>
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button" class="flecha_donde_ir derecha" aria-label="Mostrar destinos siguientes">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+            <!-- CATEGORÍA 6 -->
+
+            <section class="categoria_destino reverse" id="mercados-nocturnos">
+
+                <!-- IMAGEN GRANDE -->
+                <div class="imagen_grande_destino">
+
+                    <img src="images/night_market.jpg"
+                        alt="Mercado nocturno tradicional lleno de comida y luces en China" class="imagen_principal">
+
+                    <div class="overlay_grande">
+                        <h3>Mercados Nocturnos</h3>
+                    </div>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div class="info_categoria">
+
+                    <h4>Sabores, compras y tradición</h4>
+
+                    <div class="carrusel_destinos">
+
+                        <button type="button" class="flecha_donde_ir izquierda"
+                            aria-label="Mostrar destinos anteriores">
+                            &#10094;
+                        </button>
+
+                        <div class="slider_container">
+
+                            <div class="slider_track">
+
+                                <!-- CARD 1 -->
+                                <article class="card_pequena">
+                                    <img src="images/wangfujing.jpg" alt="Calle comercial Wangfujing en Beijing">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Wangfujing</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 2 -->
+                                <article class="card_pequena">
+                                    <img src="images/yuyuan_market.jpg" alt="Mercado tradicional Yuyuan en Shanghái">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Yuyuan Market</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 3 -->
+                                <article class="card_pequena">
+                                    <img src="images/hotpot_chongqing.jpg"
+                                        alt="Comida tradicional Hot Pot en Chongqing">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Hot Pot Chongqing</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 4 -->
+                                <article class="card_pequena">
+                                    <img src="images/tea_house.jpg" alt="Casa de té tradicional china">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Casas de Té</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 5 -->
+                                <article class="card_pequena">
+                                    <img src="images/nanjing_road.jpg"
+                                        alt="Zona comercial Nanjing Road iluminada en Shanghái">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Nanjing Road</p>
+                                    </div>
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button" class="flecha_donde_ir derecha" aria-label="Mostrar destinos siguientes">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+            <!-- CATEGORÍA 7 -->
+
+            <section class="categoria_destino" id="festivales">
+
+                <!-- IMAGEN GRANDE -->
+                <div class="imagen_grande_destino">
+
+                    <img src="images/festival_primavera.jpg"
+                        alt="Celebración tradicional del Festival de Primavera en China" class="imagen_principal">
+
+                    <div class="overlay_grande">
+                        <h3>Festival de Primavera</h3>
+                    </div>
+
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div class="info_categoria">
+
+                    <h4>Cultura, festivales y experiencias tradicionales</h4>
+
+                    <div class="carrusel_destinos">
+
+                        <button type="button" class="flecha_donde_ir izquierda"
+                            aria-label="Mostrar destinos anteriores">
+                            &#10094;
+                        </button>
+
+                        <div class="slider_container">
+
+                            <div class="slider_track">
+
+                                <!-- CARD 1 -->
+                                <article class="card_pequena">
+                                    <img src="images/festival_faroles.jpg" alt="Festival de los Faroles en China">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Festival de Faroles</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 2 -->
+                                <article class="card_pequena">
+                                    <img src="images/opera_pekin.jpg"
+                                        alt="Presentación tradicional de la Ópera de Pekín">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Ópera de Pekín</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 3 -->
+                                <article class="card_pequena">
+                                    <img src="images/dragon_boat.jpg"
+                                        alt="Carreras tradicionales del Festival del Bote del Dragón">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Bote del Dragón</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 4 -->
+                                <article class="card_pequena">
+                                    <img src="images/caligrafia_china.jpg" alt="Arte tradicional de caligrafía china">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Caligrafía China</p>
+                                    </div>
+                                </article>
+
+                                <!-- CARD 5 -->
+                                <article class="card_pequena">
+                                    <img src="images/festival_medio_otono.jpg"
+                                        alt="Celebración del Festival del Medio Otoño con faroles tradicionales en China">
+
+                                    <div class="overlay_card_destino">
+                                        <p>Festival del Medio Otoño</p>
+                                    </div>
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                        <button type="button" class="flecha_donde_ir derecha" aria-label="Mostrar destinos siguientes">
+                            &#10095;
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-logo">
+                <img src="images/logo_china.jpg" alt="Logo del sitio web de turismo en China">
+                <p>© 2026 Proyecto académico - Turismo en China</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Explorar</h4>
+                <ul>
+                    <li><a href="#">Destinos en China</a></li>
+                    <li><a href="#">Qué hacer en China</a></li>
+                    <li><a href="#">Paisajes naturales</a></li>
+                    <li><a href="#">Ciudades turísticas</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Información</h4>
+                <ul>
+                    <li><a href="#">Sobre China</a></li>
+                    <li><a href="#">Cultura y tradiciones</a></li>
+                    <li><a href="#">Gastronomía</a></li>
+                    <li><a href="#">Festivales</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Planifica tu viaje</h4>
+                <ul>
+                    <li><a href="#">Consejos de viaje</a></li>
+                    <li><a href="#">Transporte</a></li>
+                    <li><a href="#">Mejor época para viajar</a></li>
+                    <li><a href="#">Información para turistas</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

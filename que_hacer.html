@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qué hacer</title>
+    <link rel="stylesheet" href="css/Style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <img src="images/logo_china.png" alt="logo_china">
+
+        </div>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false"
+            aria-controls="menu-principal">
+            ☰
+        </button>
+
+
+        <nav id="menu-principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+
+                <li class="menu-item">
+                    <a href="donde_ir.html">Dónde ir</a>
+                    <ul class="submenu">
+                        <li><a href="donde_ir.html#ciudades">Ciudades</a></li>
+                        <li><a href="donde_ir.html#sitios-historicos">Sitios históricos</a></li>
+                        <li><a href="donde_ir.html#templos">Templos</a></li>
+                        <li><a href="donde_ir.html#paisajes-naturales">Paisajes naturales</a></li>
+                        <li><a href="donde_ir.html#pueblos-tradicionales">Pueblos tradicionales</a></li>
+                        <li><a href="donde_ir.html#mercados-nocturnos">Mercados nocturnos</a></li>
+                        <li><a href="donde_ir.html#festivales">Festivales</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="que_hacer.html">Qué hacer</a>
+                    <ul class="submenu">
+                        <li><a href="que_hacer.html#cultura-tradiciones">Cultura y tradiciones</a></li>
+                        <li><a href="que_hacer.html#gastronomia">Gastronomía</a></li>
+                        <li><a href="que_hacer.html#ciudades-modernas">Ciudades modernas</a></li>
+                        <li><a href="que_hacer.html#naturaleza-aventura">Naturaleza y aventura</a></li>
+                        <li><a href="que_hacer.html#entretenimiento">Entretenimiento</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="#">Planificar</a>
+                    <ul class="submenu">
+                        <li><a href="#">Itinerarios</a></li>
+                        <li><a href="#">Transporte</a></li>
+                        <li><a href="#">Mapa interactivo</a></li>
+                        <li><a href="#">Clima</a></li>
+                        <li><a href="#">Consejos de viaje</a></li>
+                        <li><a href="#">Preguntas frecuentes</a></li>
+                    </ul>
+                </li>
+
+                <li class="menu-item">
+                    <a href="#">Blog</a>
+                    <ul class="submenu">
+                        <li><a href="#">Artículos</a></li>
+                        <li><a href="#">Consejos de viaje</a></li>
+                        <li><a href="#">Noticias</a></li>
+                        <li><a href="#">Experiencias</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+
+
+
+        <div class="idioma">
+            <select id="idioma" name="idioma" aria-label="Seleccionar idioma">
+                <option value="es">Español</option>
+                <option value="en">Inglés</option>
+            </select>
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="que_hacer">
+
+            <h1 class="titulo-pagina">Qué hacer</h1>
+            <p>Explora china según tus intereses</p>
+
+            <div class="cards_container">
+                <article>
+                    <a href="#" class="card_filtro card_todo">
+                        <div class="overlay_card">
+                            <h2>Ver todo</h2>
+                        </div>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="#" class="card_filtro">
+                        <img src="images/cultura_tradiciones.png" alt="Cultura y tradiciones de China">
+                        <div class="overlay_card">
+                            <h2>Cultura y tradiciones</h2>
+                        </div>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="#" class="card_filtro">
+                        <img src="images/gastronomia.jpg" alt="Gastronomía china">
+                        <div class="overlay_card">
+                            <h2>Gastronomía</h2>
+                        </div>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="#" class="card_filtro">
+                        <img src="images/ciudades_modernas.jpg" alt="Ciudades modernas de China">
+                        <div class="overlay_card">
+                            <h2>Ciudades modernas</h2>
+                        </div>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="#" class="card_filtro">
+                        <img src="images/naturaleza_aventura.jpg" alt="Paisajes naturales y aventuras en China">
+                        <div class="overlay_card">
+                            <h2>Naturaleza y aventura</h2>
+                        </div>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="#" class="card_filtro">
+                        <img src="images/entretenimiento_experiencias.jpg"
+                            alt="Entretenimiento y experiencias turísticas en China">
+                        <div class="overlay_card">
+                            <h2>Entretenimiento y experiencias</h2>
+                        </div>
+                    </a>
+                </article>
+
+            </div>
+
+
+            <section class="cards_actividades">
+
+                <div class="contenedor_cards">
+
+                    <article class="card_item" id="cultura-tradiciones">
+                        <img src="images/opera_pekín.jpg"
+                            alt="Artistas con vestuario tradicional en una presentación de la Ópera de Pekín">
+                        <div class="card_info">
+                            <h4>Ópera de Pekín</h4>
+                            <p>Disfruta una de las expresiones culturales más importantes de China, llena de música y
+                                tradición.</p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="card_item" id="gastronomia">
+                        <img src="images/comida_callejera.jpg"
+                            alt="Puestos de comida callejera con platos tradicionales chinos">
+                        <div class="card_info">
+                            <h4>Comida callejera</h4>
+                            <p>Prueba sabores únicos en mercados nocturnos llenos de vida y cultura local.</p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="card_item" id="ciudades-modernas">
+                        <img src="images/Shanghái_moderno.jpg" alt="Rascacielos y arquitectura moderna de Shanghái">
+                        <div class="card_info">
+                            <h4>Shanghái moderno</h4>
+                            <p>Explora rascacielos y una de las ciudades más futuristas del mundo</p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="card_item">
+                        <img src="images/Muralla_China2.jpg"
+                            alt="Tramo de la Gran Muralla China que recorre las montañas">
+                        <div class="card_info">
+                            <h4>Gran Muralla China</h4>
+                            <p>Camina por una de las maravillas del mundo rodeada de paisajes increíbles.</p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="card_item">
+                        <img src="images/Parques_tradicionales.jpg"
+                            alt="Jardín tradicional chino con vegetación y senderos">
+                        <div class="card_info">
+                            <h4>Parques tradicionales</h4>
+                            <p>Relájate observando la vida cotidiana y actividades culturales locales.</p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="card_item" id="entretenimiento">
+                        <img src="images/Disney_Shanghái.jpg"
+                            alt="Parque temático Disney de Shanghái con atracciones y decoración">
+                        <div class="card_info">
+                            <h4>Disney Shanghái</h4>
+                            <p>Vive una experiencia mágica en uno de los parques más modernos del mundo.</p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="card_item">
+                        <img src="images/Festival_linternas.jpg"
+                            alt="Linternas iluminadas durante una celebración tradicional china">
+                        <div class="card_info">
+                            <h4>Festival de linternas</h4>
+                            <p>Vive una noche mágica llena de luces y tradición en celebraciones típicas chinas</p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="card_item" id="naturaleza-aventura">
+                        <img src="images/Montañas_Zhangjiajie.jpg"
+                            alt="Formaciones rocosas y montañas de Zhangjiajie rodeadas de niebla">
+                        <div class="card_info">
+                            <h4>Montañas Zhangjiajie</h4>
+                            <p>Descubre paisajes únicos con montañas impresionantes rodeadas de niebla.</p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                    <article class="card_item">
+                        <img src="images/Tren_bala_chino.jpg"
+                            alt="Tren de alta velocidad utilizado para viajar por China">
+                        <div class="card_info">
+                            <h4>Tren bala chino</h4>
+                            <p>Viaja a alta velocidad en uno de los sistemas de transporte más modernos del mundo. </p>
+                            <a href="#" class="btn">Ver detalles</a>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="paginacion">
+                    <a href="#" class="activo">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">4</a>
+                    <a href="#">5</a>
+                    <span>...</span>
+                    <a href="#">Siguiente</a>
+                    <a href="#">Último »</a>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+        <div class="footer-container">
+
+
+            <div class="footer-logo">
+
+                <img src="images/logo_china.png" alt="logo_china">
+                <p>© 2026 Proyecto académico - Turismo en China</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Explorar</h4>
+                <ul>
+                    <li><a href="#">Destinos en China</a></li>
+                    <li><a href="#">Qué hacer en China</a></li>
+                    <li><a href="#">Paisajes naturales</a></li>
+                    <li><a href="#">Ciudades turísticas</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Información</h4>
+                <ul>
+                    <li><a href="#">Sobre China</a></li>
+                    <li><a href="#">Cultura y tradiciones</a></li>
+                    <li><a href="#">Gastronomía</a></li>
+                    <li><a href="#">Festivales</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Planifica tu viaje</h4>
+                <ul>
+                    <li><a href="#">Consejos de viaje</a></li>
+                    <li><a href="#">Transporte</a></li>
+                    <li><a href="#">Mejor época para viajar</a></li>
+                    <li><a href="#">Información para turistas</a></li>
+
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+
+
+
+</body>
+
+</html>
